@@ -18,3 +18,5 @@ As I'm studying via FreecodeCamp, this project was created to practice the funda
 # What I learned
 - pseudo-classes and elements
 - layout buttons and placeholder
+
+<img width="561" height="800" alt="Parent Teacher" src="https://github.com/user-attachments/assets/7aa6256a-b737-44a3-ad15-6f1730c4fa20" />
